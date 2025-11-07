@@ -1,7 +1,7 @@
 To contribute to this project you will need to know the basics of [git](https://git-scm.com/), we're going to go over some of it, but I'd suggest you do research in your own time as-well (resources below).
 
 ## What is a Version control System
-Think of a version control system as a sophisticated "Track Changes" and "Version History" tool for any kind of work, not just a single document. A great way to picture it is like working on a shared Google Document, but with far more power and control.
+Think of a version control system as a sophisticated tool for Tracking Changes, and Version History for any kind of work, not just a single document. A great way to picture it is like working on a shared Google Document, but with far more power and control.
 
 ## What is git
 Git is the name of the specific software that does this job. It's the most popular version control system in the world, used by millions of developers, writers, designers, and mod-pack developers. Here’s how it works at a high level.
