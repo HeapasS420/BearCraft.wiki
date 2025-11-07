@@ -8,7 +8,7 @@ You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for 
 
 ## Setup git and github
 open up the windows terminal with your instance of Ubuntu, and run `sudo apt install git`, and another more complex command 
-```
+```sh
 (type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
 	&& sudo mkdir -p -m 755 /etc/apt/keyrings \
 	&& out=$(mktemp) && wget -nv -O$out https://cli.github.com/packages/githubcli-archive-keyring.gpg \
