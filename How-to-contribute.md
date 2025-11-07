@@ -52,7 +52,7 @@ sudo apt install openjdk-17-jdk
 ```
 
 To build BearPack run
-```sh
+```
 java -jar pakku.jar export
 ```
 
