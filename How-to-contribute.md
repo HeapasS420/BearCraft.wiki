@@ -48,3 +48,9 @@ to clone the repo
 ```sh
 git clone https://github.com/HeapasS420/BearPack.git
 ```
+
+then [cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html) into the new directory
+```sh
+cd BearPack
+```
+you are now in the repo
