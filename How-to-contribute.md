@@ -1,1 +1,1 @@
-To contribute to this project you will need to know the basics of [git](https://git-scm.com/), we're going to go over some of it, but I'd suggest you do research in your own time as-well (resources below).
+To contribute to this project you will need to know the basics of git, which we've already gone over in [[What is git]](https://github.com/HeapasS420/BearPack/wiki/Git), but I'd suggest you do research in your own time as-well (resources availabe at [[What is git]](https://github.com/HeapasS420/BearPack/wiki/Git))
