@@ -10,12 +10,12 @@ You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for 
 
 
 ## Setup git and github-cli
-open up the windows terminal with your instance of Ubuntu, and run 
+Open up WSL with your instance of Ubuntu, and run 
 ```sh
 sudo apt install git
 ```
 
-and another more complex command 
+and another more complex command.
 ```sh
 (type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
 	&& sudo mkdir -p -m 755 /etc/apt/keyrings \
@@ -28,12 +28,12 @@ and another more complex command
 	&& sudo apt install gh -y
 ```
 
-now **make sure you already have a github account**, if not you'll need to make one. then run
+Now **make sure you already have a github account**, if not you'll need to make one. Then run
 ```sh
 gh auth login
 ```
 
-and add your email and name to gits config using 
+and add your email and name to gits config using,
 ```sh
 git config --global user.name "Your Name"
 ```
@@ -48,11 +48,42 @@ it doesn't need to match the one used for your github, but it will be used to id
 ## Cloning the repo
 to clone the repo
 ```sh
-git clone https://github.com/HeapasS420/BearPack.git
+git clone -b dev https://github.com/HeapasS420/BearPack.git
 ```
+make sure to clone the dev branch, main is only for stable releases only.
 
-then [cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html) into the new directory
+Then [cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html) into the new directory
 ```sh
 cd BearPack
 ```
-you are now in the repo
+
+you are now in the repo. but before you make any changes you need to make a feature branch.
+```sh
+git branch new_feature_branch_name
+git checkout new_feature_branch_name
+```
+
+## Contributing to the repo
+after making a change say editing a file, or adding a new feature you'll need to tell git about these new files.
+```sh
+git add config/modconfig.json
+```
+
+You can also use basic bash syntax like globs (*) to add multiple files,
+
+```sh
+git add kubejs/server_scripts/bearpack/*.js
+git add kubejs/assets/kubejs/textures/item/*dye*
+```
+
+or you can tell git to add all the files git can find (WARNING: can be slow on large projects, and can cause bugs in rare cases).
+```sh
+git add .
+```
+
+Now to commit these changes run
+```sh
+git commit -m "Title summarizing the changes" -m "longer description, if needed"
+```
+remember to do this with every file you add, or change. this keeps track of files added, and makes things easy to revert.
+
