@@ -36,9 +36,7 @@ gh auth login
 and add your email and name to gits config using,
 ```sh
 git config --global user.name "Your Name"
-```
 
-```sh
 git config --global user.email "youremail@yourdomain.com"
 ```
 it doesn't need to match the one used for your github, but it will be used to identify you in your commits.
@@ -73,6 +71,7 @@ cd BearPack
 you are now in the repo. but before you make any changes you need to make a feature branch.
 ```sh
 git branch example_feature_branch_name
+
 git checkout example_feature_branch_name
 ```
 
@@ -86,6 +85,7 @@ You can also use basic bash syntax like globs (*) to add multiple files,
 
 ```sh
 git add kubejs/server_scripts/examplemod/*.js
+
 git add kubejs/assets/kubejs/textures/item/*dye*
 ```
 
