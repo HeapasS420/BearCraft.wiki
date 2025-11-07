@@ -18,8 +18,8 @@ to manage a projects history git uses a few simple powerful ideas.
 
 **1. The Repository (or "Repo")**
 
-This is the project's home. It’s a folder in your project that contains all your files and the entire Git timeline of changes. You can have a repository on your own computer (a local repo) and a copy on a server like GitHub (a remote repo) for sharing.
-<br>
+This is the project's home. It’s a folder in your project that contains all your files and the entire Git timeline of changes. You can have a repository on your own computer (a local repo) and a copy on a server like GitHub (a remote repo) for sharing.  
+  
 
 **2. Working Locally**
 
@@ -29,17 +29,16 @@ This is one of Git's best features. The entire history and all of Git's tools li
 * Create new commits to save your work.
 * Experiment with new ideas.
 
-You can do all of this **without an internet connection**, completely independent of the remote repo. It’s fast and private. 
-
+You can do all of this **without an internet connection**, completely independent of the remote repo. It’s fast and private.  
+  
 
 **3. Pushing and Pulling**
 
 When you're ready to share your work with your team, you connect to the remote repo.
 
 * `push`: You send your new commits from your local repo to the remote repo. You're "pushing" your changes out to the team.
-* `pull`: You get any new commits from the remote repo that your teammates have pushed. You're "pulling" their changes into your local copy to stay up to date.\
-\
-
+* `pull`: You get any new commits from the remote repo that your teammates have pushed. You're "pulling" their changes into your local copy to stay up to date.  
+  
 
 **4. Branching and Merging**
 
@@ -48,8 +47,8 @@ This is how you work on new ideas without breaking the main project.
 * `branch`: You create a separate, independent timeline from the main one. Think of it as a personal sandbox or a "what if" scenario. You can work on this branch, making commits, and it won't affect the stable main version until you're ready.
 * `merge`: When your work on the branch is complete, you can merge it back into the main timeline. Git is smart about this, combining your changes with the main project.
 
-You can imagine how this might be useful, say you make a change and everything breaks, all you have to do to revert the changes is switch back to main branch.\
-\
+You can imagine how this might be useful, say you make a change and everything breaks, all you have to do to revert the changes is switch back to main branch.  
+  
 
 ### Putting It All Together
 A typical workflow looks like this:
