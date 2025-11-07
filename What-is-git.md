@@ -43,8 +43,8 @@ When you're ready to share your work with your team, you connect to the remote r
 
 This is how you work on new ideas without breaking the main project.
 
-* `branch`: You create a separate, independent timeline from the main one. Think of it as a personal sandbox or a "what if" scenario. You can work on this branch, making commits, and it won't affect the stable main version until you're ready.
-* `merge`: When your work on the branch is complete, you can merge it back into the main timeline. Git is smart about this, combining your changes with the main project.
+* `branch`: You create a separate, independent timeline from the main one. Think of it as a personal sandbox or a "what if" scenario. You can work on this branch, making commits, and it won't affect the stable main branch until you're ready.
+* `merge`: When your work on the branch is complete, you can merge it back into the main branch. Git is smart about this, combining your changes with the main branch.
 
 You can imagine how this might be useful, say you make a change and everything breaks, all you have to do to revert the changes is switch back to main branch.  
   
