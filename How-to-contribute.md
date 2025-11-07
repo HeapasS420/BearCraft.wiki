@@ -5,7 +5,9 @@ You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for 
 
 2. ['Linux on Windows......Windows on Linux'](https://youtu.be/vxTW22y8zV8?si=L95U8PJ96PvRXC0T) -- by [NetworkChuck](https://www.youtube.com/@NetworkChuck)
 
-If you don't want to, or can't use WSL, you can basically follow this guide in powershell/gitbash, or any prefered development environment, but you will need to use outside resources in certain parts. 
+If you don't want to, or can't use WSL, you can basically follow this guide in powershell/gitbash, or any prefered development environment, but you will need to use outside resources in certain parts.
+
+**PLEASE READ CAREFULLY**
 
 
 ***
