@@ -1,5 +1,5 @@
-To contribute to this project you will need to install know the basics of [git](https://git-scm.com/), which we went over [here](https://github.com/HeapasS420/BearPack/wiki/What-is-git).
-You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for linux) if you use windows, for the best developer experience, I'll briefly share Guides and resources on how to do this.
+To contribute to this project you'll need to install and know the basics of [git](https://git-scm.com/), which we went over [here](https://github.com/HeapasS420/BearPack/wiki/What-is-git).
+You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for linux) for the best developer experience (if you use windows), I'll briefly share Guides and resources on how to do this.
 
 1. ['Install Windows Subsystem for Linux (WSL)'](https://youtu.be/gTf32sX9ci0?si=AgtVep7FYXyuOU3c&t=128) -- by [TechWithCosta](https://www.youtube.com/@TechWithCosta)
 
@@ -42,6 +42,8 @@ git config --global user.name "Your Name"
 git config --global user.email "youremail@yourdomain.com"
 ```
 it doesn't need to match the one used for your github, but it will be used to identify you in your commits.
+
+***
 
 ## Cloning the repo
 to clone the repo
