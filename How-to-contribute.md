@@ -7,7 +7,11 @@ You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for 
 2. ['Linux on Windows......Windows on Linux'](https://youtu.be/vxTW22y8zV8?si=L95U8PJ96PvRXC0T) -- by [NetworkChuck](https://www.youtube.com/@NetworkChuck)
 
 ## Setup git and github
-open up the windows terminal with your instance of Ubuntu, and run ```sudo apt install git```, and another more complex command 
+open up the windows terminal with your instance of Ubuntu, and run 
+```sh
+sudo apt install git
+```,
+and another more complex command 
 ```sh
 (type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
 	&& sudo mkdir -p -m 755 /etc/apt/keyrings \
