@@ -6,7 +6,7 @@ Think of a version control system as a sophisticated tool for Tracking Changes, 
 ## What is git
 Git is the name of the specific software that does this job. It's the most popular version control system in the world, used by millions of developers, writers, designers, and mod-pack developers. Here’s how it works at a high level.
 
-### Key concept: Your Project's History
+### Your Project's History
 Git organizes your project's history as a series of moments in time. Each moment is called a commit. a commit is a snapshot of your project at a specific point, It contains all the files and a message from you explaining what you changed and why.
 
 to manage a projects history git uses a few simple powerful ideas.
