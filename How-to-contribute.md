@@ -21,7 +21,7 @@ to manage a projects history git uses a few simple powerful ideas.
 This is the project's home. It’s a folder in your project that contains all your files and the entire Git timeline of changes. You can have a repository on your own computer (a local repo) and a copy on a server like GitHub (a remote repo) for sharing.
 
 
-**2. Working Locally **
+**2. Working Locally**
 
 This is one of Git's best features. The entire history and all of Git's tools live on your computer. This means you can:
  
@@ -32,7 +32,7 @@ This is one of Git's best features. The entire history and all of Git's tools li
 You can do all of this **without an internet connection**, completely independent of the remote repo. It’s fast and private. 
 
 
-**3. Pushing and Pulling **
+**3. Pushing and Pulling**
 
 When you're ready to share your work with your team, you connect to the remote repo.
 
@@ -40,7 +40,7 @@ When you're ready to share your work with your team, you connect to the remote r
 * `pull`: You get any new commits from the remote repo that your teammates have pushed. You're "pulling" their changes into your local copy to stay up to date.
 
 
-**4. Branching and Merging **
+**4. Branching and Merging**
 
 This is how you work on new ideas without breaking the main project.
 
