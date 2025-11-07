@@ -6,6 +6,10 @@ You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for 
 
 2. ['Linux on Windows......Windows on Linux'](https://youtu.be/vxTW22y8zV8?si=L95U8PJ96PvRXC0T) -- by [NetworkChuck](https://www.youtube.com/@NetworkChuck)
 
+
+***
+
+
 ## Setup git and github-cli
 open up the windows terminal with your instance of Ubuntu, and run 
 ```sh
@@ -25,7 +29,7 @@ and another more complex command
 	&& sudo apt install gh -y
 ```
 
-now _**make sure you already have a github account**_, if not you'll need to make one. then run
+now **make sure you already have a github account**, if not you'll need to make one. then run
 ```sh
 gh auth login
 ```
@@ -39,4 +43,3 @@ git config --global user.name "Your Name"
 git config --global user.email "youremail@yourdomain.com"
 ```
 it doesn't need to match the one used for your github, but it will be used to identify you in your commits.
-
