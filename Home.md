@@ -1,1 +1,1 @@
-Welcome to the BearPack wiki!
+Welcome to the BearCraft wiki!
