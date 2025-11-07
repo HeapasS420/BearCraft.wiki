@@ -42,3 +42,8 @@ git config --global user.name "Your Name"
 git config --global user.email "youremail@yourdomain.com"
 ```
 it doesn't need to match the one used for your github, but it will be used to identify you in your commits.
+
+now you can clone the repo
+```sh
+git clone https://github.com/HeapasS420/BearPack.git
+```
