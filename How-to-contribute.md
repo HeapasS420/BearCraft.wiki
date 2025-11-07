@@ -10,7 +10,8 @@ You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for 
 open up the windows terminal with your instance of Ubuntu, and run 
 ```sh
 sudo apt install git
-```,
+```
+
 and another more complex command 
 ```sh
 (type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
