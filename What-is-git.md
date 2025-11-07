@@ -1,4 +1,4 @@
-you may have very little to no clue of what git is, or does. if so this page is for you. and if you don't like reading, you can also watch this [video](https://youtu.be/hwP7WQkmECE?si=HaKg3BCiabzjubnO) by FireShip (Additional resources at the [bottom](https://github.com/HeapasS420/BearPack/wiki/What-is-git#additional-learning-resources))
+you may have very little to no clue of what git is, or does. if so this page is for you. and if you don't like reading, you can also watch this [video](https://youtu.be/hwP7WQkmECE?si=HaKg3BCiabzjubnO) by FireShip (Additional resources at the [bottom](https://github.com/HeapasS420/BearPack/wiki/What-is-git#additional-learning-resources)).
 
 ## What is a Version control System
 Think of a version control system as a sophisticated tool for Tracking Changes, and Version History for any kind of work, not just a single document. A great way to picture it is like working on a shared Google Document, but with far more power and control.
@@ -9,7 +9,7 @@ Git is the name of the specific software that does this job. It's the most popul
 
 
 ### Your Project's History
-Git organizes your project's history as a series of moments in time. Each moment is called a commit. a commit is a snapshot of your project at a specific point, It contains all the files and a message from you explaining what you changed and why.
+Git organizes your project's history as a series of moments in time. Each moment is called a commit. A commit is a snapshot of your project at a specific point, It contains all the files and a message from you explaining what you changed and why.
 
 
 to manage a projects history git uses a few simple powerful ideas.
