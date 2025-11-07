@@ -1,1 +1,18 @@
-To contribute to this project you will need to know the basics of [git](https://git-scm.com/), which we've already gone over in [previously](https://github.com/HeapasS420/BearPack/wiki/What-is-git), but I'd suggest you do research in your own time as-well.
+To contribute to this project you will need to install know the basics of [git](https://git-scm.com/), which we've already gone over [previously].
+You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for linux) if you use windows, for the best developer experience, I'll briefly share Guides and resources on how to do this.
+
+### WSL
+1. ['Install Windows Subsystem for Linux (WSL)'](https://youtu.be/gTf32sX9ci0?si=AgtVep7FYXyuOU3c&t=128) -- by [TechWithCosta](https://www.youtube.com/@TechWithCosta)
+
+2. ['Linux on Windows......Windows on Linux'](https://youtu.be/vxTW22y8zV8?si=L95U8PJ96PvRXC0T) -- by [NetworkChuck](https://www.youtube.com/@NetworkChuck)
+
+## Setup git and github
+open up the windows terminal with your instance of Ubuntu, and run `sudo apt install git`, and another more complex command `(type -p wget >/dev/null || (sudo apt update && sudo apt install wget -y)) \
+	&& sudo mkdir -p -m 755 /etc/apt/keyrings \
+	&& out=$(mktemp) && wget -nv -O$out https://cli.github.com/packages/githubcli-archive-keyring.gpg \
+	&& cat $out | sudo tee /etc/apt/keyrings/githubcli-archive-keyring.gpg > /dev/null \
+	&& sudo chmod go+r /etc/apt/keyrings/githubcli-archive-keyring.gpg \
+	&& sudo mkdir -p -m 755 /etc/apt/sources.list.d \
+	&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null \
+	&& sudo apt update \
+	&& sudo apt install gh -y`
