@@ -58,6 +58,6 @@ A typical workflow looks like this:
 4. When you're done, you merge your branch into the main version.
 5. Finally, you push the updated main version to the remote repo so everyone else can get your new feature.
 
-# additional learning resources:
+## additional learning resources:
 * [Official guide](https://git-scm.com/learn)
 * [Git Tutorial For Dummies](https://youtu.be/mJ-qvsxPHpY?si=l0XX2Dsh4sIrng97) -- by [Nick White](https://www.youtube.com/@NickWhite)
