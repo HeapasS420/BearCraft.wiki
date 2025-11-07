@@ -59,24 +59,24 @@ cd BearPack
 
 you are now in the repo. but before you make any changes you need to make a feature branch.
 ```sh
-git branch new_feature_branch_name
-git checkout new_feature_branch_name
+git branch example_feature_branch_name
+git checkout example_feature_branch_name
 ```
 
 ## Contributing to the repo
 after making a change say editing a file, or adding a new feature you'll need to tell git about these new files.
 ```sh
-git add config/modconfig.json
+git add config/example_mod_config.json
 ```
 
 You can also use basic bash syntax like globs (*) to add multiple files,
 
 ```sh
-git add kubejs/server_scripts/bearpack/*.js
+git add kubejs/server_scripts/examplemod/*.js
 git add kubejs/assets/kubejs/textures/item/*dye*
 ```
 
-or you can tell git to add all the files git can find (WARNING: can be slow on large projects, and can cause bugs in rare cases).
+or you can tell git to add all the files, git can find (WARNING: can be slow on large projects, and can cause bugs in rare cases).
 ```sh
 git add .
 ```
@@ -87,3 +87,8 @@ git commit -m "Title summarizing the changes" -m "longer description, if needed"
 ```
 remember to do this with every file you add, or change. this keeps track of files added, and makes things easy to revert.
 
+Once you feel the new feature you wanted to add is complete, submit the feature branch.
+```sh
+git push origin example_feature_branch_name
+```
+Someone will review it, possibly ask you questions, and merge it if everything is all good.
