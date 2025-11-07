@@ -25,7 +25,7 @@ and another more complex command
 	&& sudo apt install gh -y
 ```
 
-now make sure you already have a **github** account, if not you'll need to make one. then run
+now _**make sure you already have a github account**_, if not you'll need to make one. then run
 ```sh
 gh auth login
 ```
