@@ -55,8 +55,8 @@ A typical workflow looks like this:
 1. You pull the latest changes from the team to make sure you're up to date.
 2. You create a branch to work on a new feature.
 3. You do your work, saving your progress along the way with commits.
-4. When you're done, you merge your branch into the main version.
-5. Finally, you push the updated main version to the remote repo so everyone else can get your new feature.
+4. When you're done, you merge your branch into the main branch.
+5. Finally, you push the updated main branch to the remote repo so everyone else can get your new feature.
 
 ## additional learning resources:
 * [Official guide](https://git-scm.com/learn)
