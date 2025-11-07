@@ -63,7 +63,7 @@ to clone the repo
 ```sh
 git clone -b dev https://github.com/HeapasS420/BearPack.git
 ```
-make sure to clone the dev branch, main is only for stable releases only.
+make sure to clone the dev branch, main is for stable releases only.
 
 Then [cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html) into the new directory
 ```sh
