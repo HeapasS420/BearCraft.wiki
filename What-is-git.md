@@ -1,4 +1,4 @@
-you may have very little to no clue of what git is, or does. if so this page is for you. or if you don't like reading, just watch this [video](https://youtu.be/hwP7WQkmECE?si=HaKg3BCiabzjubnO) by FireShip
+you may have very little to no clue of what git is, or does. if so this page is for you. or if you don't like reading, just watch this [video](https://youtu.be/hwP7WQkmECE?si=HaKg3BCiabzjubnO) by FireShip (Additional resources at the bottom)
 
 ## What is a Version control System
 Think of a version control system as a sophisticated tool for Tracking Changes, and Version History for any kind of work, not just a single document. A great way to picture it is like working on a shared Google Document, but with far more power and control.
