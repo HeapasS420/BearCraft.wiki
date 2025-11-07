@@ -1,4 +1,3 @@
-# Git
 you may have very little to no clue of what git is, or does. if so this page is for you.
 
 ## What is a Version control System
