@@ -1,7 +1,6 @@
 To contribute to this project you will need to install know the basics of [git](https://git-scm.com/), which we went over [here](https://github.com/HeapasS420/BearPack/wiki/What-is-git).
 You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for linux) if you use windows, for the best developer experience, I'll briefly share Guides and resources on how to do this.
 
-### WSL
 1. ['Install Windows Subsystem for Linux (WSL)'](https://youtu.be/gTf32sX9ci0?si=AgtVep7FYXyuOU3c&t=128) -- by [TechWithCosta](https://www.youtube.com/@TechWithCosta)
 
 2. ['Linux on Windows......Windows on Linux'](https://youtu.be/vxTW22y8zV8?si=L95U8PJ96PvRXC0T) -- by [NetworkChuck](https://www.youtube.com/@NetworkChuck)
