@@ -1,0 +1,1 @@
+to contribute to this project you will need to know the basics of [git](https://git-scm.com/), we will go over some of it, but I'd suggest you familiarize yourself with this tool in your own time as-well (resources below), it's the most popular [version control system](https://en.wikipedia.org/wiki/Version_control) nowadays, and it's used by the majority of mod-pack developers.
