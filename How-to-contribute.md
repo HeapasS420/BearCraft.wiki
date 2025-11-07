@@ -44,6 +44,19 @@ git config --global user.email "youremail@yourdomain.com"
 it doesn't need to match the one used for your github, but it will be used to identify you in your commits.
 
 ***
+## building curseforge builds, and adding mods
+For adding mods and making re-distribute-able build to the mod pack we use a tool called pakku, 
+and luckily it comes with the repo so you don't have to install it, all you need is a java runtime.
+```sh
+sudo apt install openjdk-17-jdk
+```
+
+To build BearPack run
+```sh
+java -jar pakku.jar export
+```
+
+to add mods or anything else follow the awesome guide on the [pakku wiki](https://juraj-hrivnak.github.io/Pakku/home.html).
 
 ## Cloning the repo
 to clone the repo
