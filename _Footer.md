@@ -1,4 +1,4 @@
-additional learning resources:  
+# additional learning resources:  
   
 **1. Git**
 * [Official guide](https://git-scm.com/learn)
