@@ -4,6 +4,8 @@ you can use this to do anything you can with the WSL method, and github has a gr
 * [Download](https://desktop.github.com/download/)
 * [Guide](https://docs.github.com/en/desktop)
 
+***
+
 # WSL with Git
 To contribute to this project you'll need to install and know the basics of [git](https://git-scm.com/), which we went over [here](https://github.com/HeapasS420/BearPack/wiki/What-is-git).
 You'll also need to install an Ubuntu environment of WSL (Windows Subsystem for linux) for the best developer experience (if you use windows), I'll briefly share Guides and resources on how to do this.
