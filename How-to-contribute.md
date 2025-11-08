@@ -1,5 +1,5 @@
-# Github Desktop
-you can use this to do anything you can with the WSL method, but i can't advise you because I've personally never used it.
+# Github Desktop (Recommended)
+you can use this to do anything you can with the WSL method, and github has a great guide on how to do it all.
 
 * [Download](https://desktop.github.com/download/)
 * [Guide](https://docs.github.com/en/desktop)
