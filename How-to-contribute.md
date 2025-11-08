@@ -1,5 +1,5 @@
 # Github Desktop
-you can use this to do anything you can with the command line, but i can advise you because I've personally never used it.
+you can use this to do anything you can with the WSL method, but i can't advise you because I've personally never used it.
 
 * [Download](https://desktop.github.com/download/)
 * [Guide](https://docs.github.com/en/desktop)
