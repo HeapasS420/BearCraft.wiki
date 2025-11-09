@@ -1,8 +1,11 @@
 # Github Desktop (Recommended)
-you can use this to do anything you can with the WSL method, and github has a great guide on how to do it all.
+this is the simplest method with Github using which is the most user-friendly of the two options
+we also recommend you to complete the tutorial repository after installing before doing anything, as it is a great way to get into understanding how Github functions as a whole.
 
 * [Download](https://desktop.github.com/download/)
-* [Guide](https://docs.github.com/en/desktop)
+
+for additional help you can always check the [Guide](https://docs.github.com/en/desktop)
+
 
 
 # WSL with Git
